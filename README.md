@@ -1,6 +1,18 @@
 # PromptMetrics Skills
 
-A monorepo of [Claude Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview), each in its own folder with a model-facing `SKILL.md` and a human-facing `README.md`. MIT-licensed — use, fork, and ship.
+[PromptMetrics](https://www.promptmetrics.dev) is a Berlin studio for governed AI workflows and human oversight — "the open prompt registry." This repo is the open half of that work: reference [Claude Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) published as plain markdown, MIT-licensed, free to install and read.
+
+> **There's no demo. There's just the code.** Read it first. Talk to us when you're ready.
+
+## Why we open-source this
+
+A skill is a plain markdown file that tells Claude how to do a real task. We give the skill away because a free skill that does most of a job isn't a lost sale — **it's the proof.** Vendors have oversold AI; operators are burned, and that wariness is well-earned. So instead of a pitch, we publish the working file and let you run it yourself.
+
+What a markdown file *can't* do is the part we sell: stack integration, governance, change management, and building human fluency inside your team. The line is deliberate — **a half-maintained skill that breaks is how reputations get damaged, and we won't do that to you or to us.** These reference skills are free and MIT-licensed; the maintained, supported, customized versions live behind paid engagements.
+
+## The one rule every skill follows
+
+**The agent drafts; a human reviews and decides.** Every skill here is read-only and never auto-sends, auto-posts, or auto-schedules anything. Output is local files you read before circulating. The human is always the gate.
 
 ## Skills
 
@@ -8,7 +20,7 @@ A monorepo of [Claude Agent Skills](https://platform.claude.com/docs/en/agents-a
 |---|---|---|
 | **qbr-prep** | Drafts an internal QBR from HubSpot CRM data, open tickets, and product usage — risk-ranked, evidence-grounded, read-only. | [`./qbr-prep/`](./qbr-prep/) |
 
-> Adding a skill? See [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+> Adding a skill? See [`CONTRIBUTING.md`](./CONTRIBUTING.md). Each skill folder has its own `README.md` (for humans) alongside its `SKILL.md` (for Claude) — GitHub renders it as a landing page.
 
 ## Install a skill (Claude Code)
 
@@ -24,7 +36,7 @@ cp -r skills/qbr-prep ~/.claude/skills/qbr-prep
 cp -r skills/qbr-prep .claude/skills/qbr-prep
 ```
 
-Restart Claude Code (or start a new session). The skill loads automatically — Claude reads only the `name` + `description` from `SKILL.md` at startup and pulls the rest on demand, so installed skills cost almost no context until you trigger them.
+Restart Claude Code (or start a new session). Claude reads only the `name` + `description` from `SKILL.md` at startup and pulls the rest on demand, so installed skills cost almost no context until you trigger them.
 
 ## Install on claude.ai
 
@@ -46,7 +58,7 @@ skills/
     └── evals/           ← expected-behavior cases
 ```
 
-The `SKILL.md` / `README.md` split is deliberate: `SKILL.md` is optimized for the model (trigger description, workflow, guardrails); `README.md` is optimized for a human browsing GitHub (examples, install, before/after). GitHub renders each folder's `README.md` automatically, so every skill gets its own landing page.
+The `SKILL.md` / `README.md` split is deliberate: `SKILL.md` is optimized for the model (trigger description, workflow, guardrails); `README.md` is optimized for a human browsing GitHub (examples, install, before/after).
 
 ## License
 
