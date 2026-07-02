@@ -2,13 +2,13 @@
 
 [PromptMetrics](https://www.promptmetrics.dev) is a Berlin studio for governed AI workflows and human oversight — "the open prompt registry." This repo is the open half of that work: reference [Claude Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) published as plain markdown, MIT-licensed, free to install and read.
 
-> **There's no demo. There's just the code.** Read it first. Talk to us when you're ready.
+> **There's no demo. There's just the code.** Read the code first. Talk to us when you're ready.
 
 ## Why we open-source this
 
 A skill is a plain markdown file that tells Claude how to do a real task. We give the skill away because a free skill that does most of a job isn't a lost sale — **it's the proof.** Vendors have oversold AI; operators are burned, and that wariness is well-earned. So instead of a pitch, we publish the working file and let you run it yourself.
 
-What a markdown file *can't* do is the part we sell: stack integration, governance, change management, and building human fluency inside your team. The line is deliberate — **a half-maintained skill that breaks is how reputations get damaged, and we won't do that to you or to us.** These reference skills are free and MIT-licensed; the maintained, supported, customized versions live behind paid engagements.
+What a markdown file *can't* do is the part we sell — connect into your stack, govern who approves what, document the data flow, manage the change inside your team, and build the human fluency to keep it running. The line is deliberate: **a half-maintained skill that breaks is how reputations get damaged, and we won't do that to you or to us.** These reference skills are free and MIT-licensed. Want a skill maintained, supported, and customised to your stack? That lives in a paid engagement, or behind the Operator Stack paid tier.
 
 ## The one rule every skill follows
 
