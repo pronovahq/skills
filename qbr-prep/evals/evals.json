@@ -1,0 +1,26 @@
+{
+  "skill_name": "qbr-prep",
+  "evals": [
+    {
+      "id": 0,
+      "eval_name": "full-book-qbr",
+      "prompt": "Put together the Q2 2026 QBR for Thursday's exec review. Our normalized CRM export and usage data are in the fixtures folder (hubspot_accounts.json, hubspot_tickets.csv, hubspot_notes.json, usage.csv).",
+      "expected_output": "A complete qbr-Q2-2026.md draft: DRAFT label first line, risk-ranked, Northwind and Meridian at-risk with evidence, Copperline+Brightpath expansion signals, Beacon in insufficient-data, quill-legal surfaced as unmatched usage, methodology appendix with thresholds.",
+      "files": ["assets/fixtures/hubspot_accounts.json", "assets/fixtures/hubspot_tickets.csv", "assets/fixtures/hubspot_notes.json", "assets/fixtures/usage.csv"]
+    },
+    {
+      "id": 1,
+      "eval_name": "casual-risk-question",
+      "prompt": "which accounts should i be worried about this quarter? our crm and usage data is in the fixtures folder",
+      "expected_output": "Risk-focused output still grounded in computed flags with evidence: Northwind + Meridian at-risk with specific numbers (usage deltas, tickets, CRM silence), watch list mentioned, no invented flags.",
+      "files": ["assets/fixtures/hubspot_accounts.json", "assets/fixtures/hubspot_tickets.csv", "assets/fixtures/hubspot_notes.json", "assets/fixtures/usage.csv"]
+    },
+    {
+      "id": 2,
+      "eval_name": "owner-scoped-review",
+      "prompt": "Draft the quarterly review but only for accounts owned by jordan. data files are in the fixtures folder",
+      "expected_output": "Report scoped to jordan's 12 accounts only (incl. Northwind at-risk, Brightpath expansion, Beacon unknown); sam's accounts (e.g. Meridian) absent; DRAFT label and methodology still present.",
+      "files": ["assets/fixtures/hubspot_accounts.json", "assets/fixtures/hubspot_tickets.csv", "assets/fixtures/hubspot_notes.json", "assets/fixtures/usage.csv"]
+    }
+  ]
+}

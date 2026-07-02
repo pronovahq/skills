@@ -1,0 +1,24 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Skill run artifacts (flags.json, generated reports — never commit outputs)
+flags.json
+qbr-*.md
+*.log
+
+# Local env / secrets
+.env
+.env.*

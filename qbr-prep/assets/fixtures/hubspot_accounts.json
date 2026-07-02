@@ -1,0 +1,218 @@
+[
+  {
+    "account_id": "northwind-logistics",
+    "name": "Northwind Logistics",
+    "owner": "jordan",
+    "arr": 64000,
+    "renewal_date": "2026-09-08",
+    "last_activity_date": "2026-06-02",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "meridian-health",
+    "name": "Meridian Health Systems",
+    "owner": "sam",
+    "arr": 82000,
+    "renewal_date": "2026-08-11",
+    "last_activity_date": "2026-06-16",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "copperline-mfg",
+    "name": "Copperline Manufacturing",
+    "owner": "sam",
+    "arr": 38000,
+    "renewal_date": "2026-10-06",
+    "last_activity_date": "2026-06-16",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "brightpath-software",
+    "name": "Brightpath Software",
+    "owner": "jordan",
+    "arr": 45000,
+    "renewal_date": "2026-11-17",
+    "last_activity_date": "2026-06-16",
+    "open_expansion_deal": true
+  },
+  {
+    "account_id": "juniper-supply",
+    "name": "Juniper Supply Co",
+    "owner": "jordan",
+    "arr": 21000,
+    "renewal_date": "2026-10-20",
+    "last_activity_date": "2026-06-16",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "cobalt-media",
+    "name": "Cobalt Media Group",
+    "owner": "jordan",
+    "arr": 18000,
+    "renewal_date": "2027-01-26",
+    "last_activity_date": "2026-05-12",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "atlas-freight",
+    "name": "Atlas Freight",
+    "owner": "sam",
+    "arr": 29000,
+    "renewal_date": "2026-12-01",
+    "last_activity_date": "2026-06-09",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "sable-logistics",
+    "name": "Sable Logistics",
+    "owner": "jordan",
+    "arr": 34000,
+    "renewal_date": "2026-11-17",
+    "last_activity_date": "2026-04-21",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "garnet-retail",
+    "name": "Garnet Retail Group",
+    "owner": "sam",
+    "arr": 39000,
+    "renewal_date": "2026-08-11",
+    "last_activity_date": "2026-06-16",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "harbor-finch",
+    "name": "Harbor & Finch",
+    "owner": "sam",
+    "arr": 26000,
+    "renewal_date": "2026-12-29",
+    "last_activity_date": "2026-06-23",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "acme-corp",
+    "name": "Acme Corp",
+    "owner": "jordan",
+    "arr": 55000,
+    "renewal_date": "2027-04-06",
+    "last_activity_date": "2026-06-23",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "bluewater-labs",
+    "name": "Bluewater Labs",
+    "owner": "sam",
+    "arr": 33000,
+    "renewal_date": "2027-02-23",
+    "last_activity_date": "2026-06-23",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "fernwood-farms",
+    "name": "Fernwood Farms",
+    "owner": "jordan",
+    "arr": 15000,
+    "renewal_date": "2027-05-11",
+    "last_activity_date": "2026-06-16",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "kestrel-security",
+    "name": "Kestrel Security",
+    "owner": "sam",
+    "arr": 47000,
+    "renewal_date": "2027-03-23",
+    "last_activity_date": "2026-06-23",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "orchid-hotels",
+    "name": "Orchid Hotels",
+    "owner": "sam",
+    "arr": 31000,
+    "renewal_date": "2027-03-09",
+    "last_activity_date": "2026-06-16",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "northstar-trucking",
+    "name": "Northstar Trucking",
+    "owner": "jordan",
+    "arr": 42000,
+    "renewal_date": "2027-02-09",
+    "last_activity_date": "2026-06-23",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "pacific-coast-credit",
+    "name": "Pacific Coast Credit Union",
+    "owner": "sam",
+    "arr": 67000,
+    "renewal_date": "2027-04-20",
+    "last_activity_date": "2026-06-16",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "sagebot-ai",
+    "name": "Sagebot AI",
+    "owner": "jordan",
+    "arr": 28000,
+    "renewal_date": "2027-01-12",
+    "last_activity_date": "2026-06-23",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "tamarind-foods",
+    "name": "Tamarind Foods",
+    "owner": "sam",
+    "arr": 19000,
+    "renewal_date": "2027-02-16",
+    "last_activity_date": "2026-06-16",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "veridian-re",
+    "name": "Veridian Real Estate",
+    "owner": "jordan",
+    "arr": 52000,
+    "renewal_date": "2027-05-04",
+    "last_activity_date": "2026-06-23",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "lumen-edu",
+    "name": "Lumen Education",
+    "owner": "sam",
+    "arr": 23000,
+    "renewal_date": "2027-01-26",
+    "last_activity_date": "2026-06-16",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "brindle-construction",
+    "name": "Brindle Construction",
+    "owner": "jordan",
+    "arr": 36000,
+    "renewal_date": "2026-12-29",
+    "last_activity_date": "2026-06-23",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "marenova-bio",
+    "name": "Marenova Bio",
+    "owner": "sam",
+    "arr": 49000,
+    "renewal_date": "2027-03-23",
+    "last_activity_date": "2026-06-16",
+    "open_expansion_deal": false
+  },
+  {
+    "account_id": "beacon-analytics",
+    "name": "Beacon Analytics",
+    "owner": "jordan",
+    "arr": 24000,
+    "renewal_date": "2027-01-12",
+    "last_activity_date": "2026-06-16",
+    "open_expansion_deal": false
+  }
+]

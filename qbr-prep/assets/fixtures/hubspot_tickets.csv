@@ -1,0 +1,18 @@
+account_id,created_date,priority,status,subject
+northwind-logistics,2026-05-19,MEDIUM,closed,Salesforce sync failing for EU instance
+northwind-logistics,2026-06-02,MEDIUM,open,Workflows silently skipping records
+meridian-health,2026-03-03,MEDIUM,closed,Onboarding question: user provisioning
+meridian-health,2026-05-05,HIGH,open,Rollout blocked: SSO integration failing org-wide
+meridian-health,2026-05-19,MEDIUM,closed,Data export timeout
+copperline-mfg,2026-04-07,LOW,closed,Add SSO domain for second business unit
+brightpath-software,2026-03-17,LOW,closed,How-to: dashboard sharing
+atlas-freight,2026-02-17,LOW,closed,Feature question: scheduling
+atlas-freight,2026-04-21,MEDIUM,open,Webhook retries exhausted
+atlas-freight,2026-05-19,MEDIUM,open,Rate limit errors on bulk sync
+atlas-freight,2026-06-09,LOW,closed,UI: filter reset on refresh
+garnet-retail,2026-05-26,MEDIUM,closed,POS integration timeout
+garnet-retail,2026-06-09,MEDIUM,open,Inventory sync duplicate records
+acme-corp,2026-03-03,LOW,closed,How-to: template sharing
+bluewater-labs,2026-05-12,LOW,closed,Billing address update
+kestrel-security,2026-01-20,MEDIUM,closed,Audit log export format
+orchid-hotels,2026-06-02,LOW,closed,Rename workspace

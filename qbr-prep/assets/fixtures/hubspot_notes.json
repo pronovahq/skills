@@ -1,0 +1,164 @@
+[
+  {
+    "account_id": "northwind-logistics",
+    "timestamp": "2026-04-14",
+    "author": "jordan",
+    "body": "Routine check-in with Dana R. All green. She mentioned reorg rumors on their side in passing \u2014 didn't sound concerned."
+  },
+  {
+    "account_id": "meridian-health",
+    "timestamp": "2026-05-05",
+    "author": "sam",
+    "body": "Escalation call re: SSO failure. VP Ops frustrated, rollout to 3 sites paused. Committed to daily updates."
+  },
+  {
+    "account_id": "meridian-health",
+    "timestamp": "2026-06-16",
+    "author": "sam",
+    "body": "Weekly sync: SSO fix in progress on their IT side too. Tone improving but renewal is a real question."
+  },
+  {
+    "account_id": "copperline-mfg",
+    "timestamp": "2026-05-26",
+    "author": "sam",
+    "body": "Great call. Their ops director asked whether current pricing covers a second team \u2014 they connected the plant-floor unit last month. Parked it until renewal."
+  },
+  {
+    "account_id": "copperline-mfg",
+    "timestamp": "2026-06-16",
+    "author": "sam",
+    "body": "Quick follow-up on the second-team question \u2014 still parked, but usage keeps climbing. Healthy account, revisit at renewal."
+  },
+  {
+    "account_id": "brightpath-software",
+    "timestamp": "2026-06-16",
+    "author": "jordan",
+    "body": "Expansion deal opened: +15 seats for analytics team. Champion pushing internally."
+  },
+  {
+    "account_id": "juniper-supply",
+    "timestamp": "2026-06-16",
+    "author": "jordan",
+    "body": "Check-in: they lost two ops hires, usage down because seats sit empty. Backfills posted \u2014 expect recovery next quarter."
+  },
+  {
+    "account_id": "cobalt-media",
+    "timestamp": "2026-05-12",
+    "author": "jordan",
+    "body": "Left voicemail, no response. Second attempt this month."
+  },
+  {
+    "account_id": "atlas-freight",
+    "timestamp": "2026-06-09",
+    "author": "sam",
+    "body": "Touched base on the open rate-limit ticket \u2014 their dev team is investigating client-side."
+  },
+  {
+    "account_id": "sable-logistics",
+    "timestamp": "2026-04-21",
+    "author": "jordan",
+    "body": "Quarterly check-in. Mentioned restructuring their logistics ops, sounded stretched."
+  },
+  {
+    "account_id": "garnet-retail",
+    "timestamp": "2026-06-16",
+    "author": "sam",
+    "body": "Reaching out about the two open tickets. Retail ops lead said they're swamped with holiday prep."
+  },
+  {
+    "account_id": "harbor-finch",
+    "timestamp": "2026-04-28",
+    "author": "sam",
+    "body": "Quarterly review call, all fine. NOTE: they never file tickets \u2014 they email Sam directly. Watch for shadow issues."
+  },
+  {
+    "account_id": "harbor-finch",
+    "timestamp": "2026-06-23",
+    "author": "sam",
+    "body": "Quick email check-in; all quiet, no concerns raised."
+  },
+  {
+    "account_id": "acme-corp",
+    "timestamp": "2026-06-23",
+    "author": "jordan",
+    "body": "Monthly sync. Steady usage, happy team. Discussed roadmap."
+  },
+  {
+    "account_id": "bluewater-labs",
+    "timestamp": "2026-06-23",
+    "author": "sam",
+    "body": "Renewal conversation started early, positive."
+  },
+  {
+    "account_id": "fernwood-farms",
+    "timestamp": "2026-06-16",
+    "author": "jordan",
+    "body": "Seasonal usage pattern as expected."
+  },
+  {
+    "account_id": "kestrel-security",
+    "timestamp": "2026-06-23",
+    "author": "sam",
+    "body": "Security review passed, expansion possible next year."
+  },
+  {
+    "account_id": "orchid-hotels",
+    "timestamp": "2026-06-16",
+    "author": "sam",
+    "body": "New GM onboarded, asked for training session."
+  },
+  {
+    "account_id": "northstar-trucking",
+    "timestamp": "2026-06-23",
+    "author": "jordan",
+    "body": "Steady usage, routing workflows running on schedule."
+  },
+  {
+    "account_id": "pacific-coast-credit",
+    "timestamp": "2026-06-16",
+    "author": "sam",
+    "body": "Compliance audit prep wrapped, all workflows documented."
+  },
+  {
+    "account_id": "sagebot-ai",
+    "timestamp": "2026-06-23",
+    "author": "jordan",
+    "body": "Productive sync, exploring workflow templates for their onboarding."
+  },
+  {
+    "account_id": "tamarind-foods",
+    "timestamp": "2026-06-16",
+    "author": "sam",
+    "body": "Seasonal SKU push went smoothly, no issues."
+  },
+  {
+    "account_id": "veridian-re",
+    "timestamp": "2026-06-23",
+    "author": "jordan",
+    "body": "Listings sync stable, team happy with the new workflow."
+  },
+  {
+    "account_id": "lumen-edu",
+    "timestamp": "2026-06-16",
+    "author": "sam",
+    "body": "Summer term rollout on track, usage steady."
+  },
+  {
+    "account_id": "brindle-construction",
+    "timestamp": "2026-06-23",
+    "author": "jordan",
+    "body": "Project sites all connected, no field complaints."
+  },
+  {
+    "account_id": "marenova-bio",
+    "timestamp": "2026-06-16",
+    "author": "sam",
+    "body": "Lab data pipelines running clean, renewal not a concern."
+  },
+  {
+    "account_id": "beacon-analytics",
+    "timestamp": "2026-06-16",
+    "author": "jordan",
+    "body": "Good call. Reminder: their instance predates usage instrumentation \u2014 no telemetry until they migrate."
+  }
+]
