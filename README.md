@@ -63,3 +63,7 @@ The `SKILL.md` / `README.md` split is deliberate: `SKILL.md` is optimized for th
 ## License
 
 MIT — see [`LICENSE`](./LICENSE). Each skill folder inherits the repo license unless it declares otherwise.
+
+---
+
+Built by [Izzy Aly](https://github.com/iiizzzyyy) at [PromptMetrics](https://github.com/promptmetrics).
